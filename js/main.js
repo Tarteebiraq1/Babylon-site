@@ -109,7 +109,7 @@
 
   /* Activities ------------------------------------------------------------ */
   const latest = $("#latest");
-  if (latest) latest.innerHTML = S.activities.filter(a => a.date.includes("-")).slice(0, +latest.dataset.n)
+  if (latest) latest.innerHTML = S.activities.filter(a => a.date).slice(0, +latest.dataset.n)
     .map(a => `<li>${icon(a.cat)}<div><h3>${esc(a[L][0])}</h3><span>${month(a.date)} ${digits(a.date.slice(0, 4))}</span></div></li>`).join("");
 
   const list = $("#activities");
